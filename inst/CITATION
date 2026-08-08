@@ -1,0 +1,13 @@
+bibentry(
+  bibtype  = "Manual",
+  title    = "nimbleExtra: Interoperating with NIMBLE for Generic Analysis of MCMC Samples",
+  author   = "Brook G. Milligan",
+  journal  = "",
+  year     = 2026,
+  volume   = "",
+  number   = "",
+  pages    = "",
+  doi      = "",
+  note     = "R package version 0.1.15",
+  url      = "https://CRAN.R-project.org/package=nimbleExtra"
+)
